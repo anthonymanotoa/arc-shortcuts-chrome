@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arc Shortcuts · Ajustes</title>
+  <link rel="stylesheet" href="options.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">TU EXTENSIÓN · VERSIÓN <span id="version">0.1.0</span></p>
+    <h1>Volver a la última pestaña.</h1>
+    <p class="intro">Pulsas una vez: A → B. Pulsas otra vez: B → A. Se usan las dos últimas pestañas de esta ventana, aunque estén lejos en la barra.</p>
+    <section aria-labelledby="shortcut-heading">
+      <h2 id="shortcut-heading">Atajo actual</h2>
+      <p id="shortcut" role="status">Comprobando…</p>
+      <button id="shortcuts" type="button">Abrir atajos de Chrome</button>
+      <p class="hint">En Mac, el atajo inicial es Control + Q. También puedes pulsar el icono de la extensión. Si Chrome ya usa esa combinación, elige otra.</p>
+    </section>
+    <section aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Solo lo necesario</h2>
+      <p>Guarda dos identificadores de pestañas por ventana en memoria de sesión. No lee páginas, direcciones, títulos, historial ni marcadores. No hace conexiones de red.</p>
+      <p class="hint">Cada perfil conserva su propio estado. La extensión está desactivada en incógnito. Al cerrar Chrome, el estado temporal se borra.</p>
+    </section>
+    <details>
+      <summary>Usar exactamente Control + Tab</summary>
+      <p>Chrome no acepta Tab en los atajos estándar de extensiones. Esta asignación requiere un ajuste avanzado, específico de Chrome, que debe comprobarse después de instalar.</p>
+      <ol>
+        <li>Abre «Atajos de Chrome» con el botón de arriba.</li>
+        <li>Abre las herramientas para desarrolladores de esa página con Command + Option + J.</li>
+        <li>Revisa el texto de abajo. Solo cambia el comando de esta extensión. Si decides usarlo, ejecútalo manualmente en esa consola.</li>
+        <li>Visita A, después B, y prueba Control + Tab dos veces, soltando ambas teclas entre pulsaciones.</li>
+      </ol>
+      <label for="binding">Asignación para esta instalación</label>
+      <textarea id="binding" readonly rows="6" spellcheck="false"></textarea>
+      <p class="hint">La extensión nunca ejecuta este texto. Usa una función interna de Chrome y puede dejar de funcionar tras una actualización. Si Chrome lo rechaza o pide cambiar una protección, conserva Control + Q.</p>
+    </details>
+    <footer>Command + S para la barra lateral se configura en macOS, en Atajos de aplicaciones → Google Chrome → Collapse Vertical Tabs.</footer>
+  </main>
+</body>
+</html>

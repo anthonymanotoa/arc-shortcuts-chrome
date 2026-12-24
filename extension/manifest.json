@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Arc Shortcuts",
+  "short_name": "Arc Keys",
+  "version": "0.1.0",
+  "minimum_chrome_version": "121",
+  "description": "Alterna entre las dos últimas pestañas de esta ventana. Sin leer páginas, historial ni marcadores.",
+  "permissions": ["storage"],
+  "incognito": "not_allowed",
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "Alternar las dos últimas pestañas" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "commands": {
+    "toggle-last-tab": {
+      "suggested_key": { "default": "Alt+Q", "mac": "MacCtrl+Q" },
+      "description": "Alternar las dos últimas pestañas de esta ventana"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+  }
+}

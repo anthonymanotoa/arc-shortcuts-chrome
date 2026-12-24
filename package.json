@@ -1,0 +1,13 @@
+{
+  "name": "arc-shortcuts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Alterna las dos últimas pestañas de Chrome sin leer su contenido.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check.mjs",
+    "package": "node scripts/package.mjs"
+  }
+}
